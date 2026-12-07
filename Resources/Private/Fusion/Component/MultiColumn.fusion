@@ -51,7 +51,7 @@ prototype(TechDivision.NodeTypes.FlexColumnLayouts:MultiColumn) < prototype(Neos
     }
     containerStyles = TechDivision.NodeTypes.FlexColumnLayouts:Helper.VisualStyles
 
-    columns = Neos.Fusion:Collection {
+    columns = Neos.Fusion:Loop {
         @context.columnLayout = ${q(node).property('layout')}
         @context.parentNode = ${node}
         collection = ${q(node).children('[instanceof TechDivision.NodeTypes.FlexColumnLayouts:FlexCollection]')}
